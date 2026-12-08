@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>'당선문자' 디지털 본부</title>
+    <link rel="stylesheet" href="./css/winning-text_globals.css" />
+    <link rel="stylesheet" href="./css/winning-text_styleguide.css" />
+    <link rel="stylesheet" href="./css/winning-text_style.css" />
+  </head>
+
+  <body>
+
+    <div class="winning-text">
+
+      /* 히어로 섹션 */
+
+      <div class="hero-section">
+        <div class="hero-title-wrap">
+          <p class="hero-text">유권자의 손안에 띄우는 승리의 깃발</p>
+          <div class="div">
+            <div class="hero-text-1">‘당선문자’</div>
+            <div class="hero-text-2">디지털 본부</div>
+          </div>
+          <p class="p">
+            읽히지 않는 문자는 예산 낭비입니다. 후보자의 이름과 사진이 담긴 RCS 메시지,<br />그리고 30분 만에
+            완성되는 프리미엄 웹페이지로 지지율의 격차를 만드세요.
+          </p>
+          <div class="hero-button">
+            <button class="button-1">
+              <div class="button-2">
+                <div class="open-modal-btn">전문가 상담 신청</div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      /* 모달 섹션 */
+
+      <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-window">
+            <button id="closeModal" class="close-x">&times;</button>
+            
+            <div class="modal-title">필승을 위한 디지털 전략, 지금 시작하세요</div>
+
+            <form id="consultForm">
+                <div class="form-group">
+                    <label>후보자님 성함 *</label>
+                    <input type="text" placeholder="후보자님 성함을 입력해 주세요." required>
+                </div>
+
+                <div class="form-group">
+                    <label>신청자님 성함 *</label>
+                    <input type="text" placeholder="신청자님 성함을 입력해 주세요." required>
+                </div>
+
+                <div class="form-group">
+                    <label>연락처 *</label>
+                    <input type="tel" placeholder="연락 가능한 휴대폰 번호를 입력해 주세요." required>
+                </div>
+
+                <div class="feature-section">
+                    <div class="feature-title">주요 관심 기능 <span>[중복 선택 가능]</span></div>
+                    
+                    <div class="checkbox-list">
+                        <label class="custom-check">
+                            <input type="checkbox" name="f1">
+                            <span class="checkmark"></span> 프리미엄 모바일 웹 구축
+                        </label>
+                        <label class="custom-check">
+                            <input type="checkbox" name="f2">
+                            <span class="checkmark"></span> 20건 이하 수동 발송 (유권해석 완료)
+                        </label>
+                        <label class="custom-check">
+                            <input type="checkbox" name="f3">
+                            <span class="checkmark"></span> RCS 대량 발송 (성함/사진 노출)
+                        </label>
+                        <label class="custom-check">
+                            <input type="checkbox" name="f4">
+                            <span class="checkmark"></span> SNS 통합 허브 구축
+                        </label>
+                    </div>
+                </div>
+
+                <div class="agreement-area">
+                    <span class="agreement-label">개인정보 수집 및 이용 동의 [필수]</span>
+                    <label class="custom-check check-center">
+                        <input type="checkbox" required>
+                        <span class="checkmark"></span> 네, 동의합니다.
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-button">상담 신청하기</button>
+            </form>
+        </div>
+      </div>
+
+      /* 24시간 잠들지 않는 모바일 본부 섹션 */
+      
+      <div class="section">
+          <div class="title-wrap">
+            <div class="title">후보자의 진심이 머무는 곳,</div>
+            <div class="s-title">24시간 잠들지 않는 <div class="s-title-purple">모바일 본부</div></div>
+          </div>
+
+          <dv class="smartphone-wrap">
+              <!-- 스마트폰 기기 프레임 (목업) -->
+              <div class="mockup-device-modern">
+                  <div class="dynamic-island">
+                      <div class="camera-lens"></div>
+                  </div>
+                  <div class="phone-screen">
+                      <!-- 스크롤될 실제 이미지 (360x1134) -->
+                      <img class="scrolling-img" src="./img/Frame-2_phone.jpg" alt="공보물 이미지" />
+                  </div>
+                  <!-- 최신폰은 홈버튼 없이 하단 바 스타일 -->
+                  <div class="bottom-indicator"></div>
+              </div>
+
+              <!-- 기존 SNS 아이콘 레이어 -->
+              <div class="SNS">
+                  <img class="SNS-youtube" src="./img/SNS_youtube.png" alt="유튜브" />
+                  <img class="SNS-instar" src="./img/SNS_instar.png" alt="인스타그램" />
+                  <img class="SNS-facebook" src="./img/SNS_facebook.png" alt="페이스북" />
+              </div>
+          </dv>
+
+          <div class="card-warp">
+              <p class="card-text">
+                <span class="span">유튜브, 인스타그램, 페이스북에 흩어진 <br /></span>
+                <span class="text-wrapper-2">후보자의 활동을 단 하나의 웹페이지로 <br /></span>
+                <span class="span">집결시킵니다.</span>
+              </p>
+              <div class="card">
+                <p class="s-card-text">
+                  출마 선언문부터 핵심 공약 영상,생생한 현장 사진까지.<br />후보자의 브랜딩에 맞춰 AI 엔진이 최적으로
+                  배치합니다.
+                </p>
+              </div>
+              <div class="s-card">
+                  <p class="s-card-text">
+                    유권자가 가장 먼저 봐야 할 핵심 콘텐츠를<br />상단에 배치하여 짧은 방문에도 확실한 인상을 남깁니다.
+                  </p>
+              </div>
+          </div>
+        </div>
+    
+      /* '후보자 이름' RCS 프리미엄 메시지 */
+
+      <div class="section-2">
+        <div class="bg-gray"></div>
+        <div class="s-title-wrap">
+          <div class="title-2">스팸이 아닌,</div>
+          <div class="title-3">‘후보자 이름’으로 기억되는 첫인상</div>
+          <div class="title-4">RCS 프리미엄 메시지</div>
+        </div>
+        <div class="subtitle-wrap">
+          <p class="subtitle-text">유권자가 메시지를 받는 순간. 이미 후보자와의 신뢰는 시작됩니다.</p>
+        </div>
+        <div class="smartphone-card">
+          <div class="card-wrap">
+            <div class="s-card-wrap">
+              <div class="card-title-wrap">
+                <img class="card-icon" src="./img/s2_icon1.png" />
+                <p class="card-title">후보자 이름 &amp; 사진으로 문자 발송</p>
+              </div>
+              <p class="card-text-2">
+                낯선 번호 대신 후보자의 사진과 이름으로 메시지를 발송하세요. <br />발신번호의 한계를 넘어 확실한 각인
+                효과를 경험하세요.
+              </p>
+            </div>
+            <div class="card-wrap-2">
+              <div class="card-title-wrap">
+                <img class="s-card-icon" src="./img/s2_icon2.png" />
+                <div class="s-card-title">2배 더 깊은 메시지</div>
+              </div>
+              <p class="card-text-3">
+                일반 SMS 대비 최대 2배의 텍스트 분량 지원. <br />줄여 쓰지 않아도 후보자의 정책을 여유 있게 전달할 수
+                있습니다.
+              </p>
+            </div>
+            <div class="card-wrap-3">
+              <div class="card-title-wrap">
+                <img class="img" src="./img/s2_icon3.png" />
+                <div class="card-title-2">가독성 극대화</div>
+              </div>
+              <p class="card-text-4">
+                링크만 덩그러니 있는 문자 대신, 깔끔한 버튼형 UI로 <br />웹페이지 접속률을 비약적으로 높입니다.
+              </p>
+            </div>
+          </div>
+          <img class="smartphone-img" src="./img/s2_img.png" />
+        </div>
+      </div>
+
+      /* '20건 수동 발송' 섹션 */
+
+      <div class="section-3">
+        <div class="bg-wrap">
+          <div class="s-bg-gray"></div>
+            <div class="bg-white"></div>
+              <div class="frame"><p class="text-wrapper-3">가장 민감한 문제, 당선문자가 완벽한 방패가 되어 드립니다.</p></div>
+                <div class="s-subtitle-wrap">
+                <p class="title-6">8회 제한을 넘는 정밀 타격, 법적 리스크 제로</p>
+                  <div class="title-7">‘20건 수동 발송’</div>
+                </div>
+        </div>
+
+        <div class="s-card-1">
+        <img class="icon-1" src="./img/s3_icon1.png" />
+        <div class="title-5">유권해석 완료</div>
+        <p class="subtitle">
+          선관위 대응 성공 사례 보유.<br />법적 근거와 함께 제공되는 가장 안전하고 확실한 발송 방식
+        </p>
+        </div>
+
+        <div class="s-card-2">
+          <img class="icon-2" src="./img/s3_icon2.png" />
+          <div class="title-5">쉬운 조작법</div>
+          <p class="subtitle">마우스 클릭과 드래그,<br />혹은 키보드 조작만으로 끝나는 직관적인 인터페이스</p>
+        </div>
+
+        <div class="s-card-3">
+          <div class="icon-wrap">
+            <img class="icon-3" src="./img/s3_icon3.png" />
+          </div>  
+          <div class="title-5">핵심 지지자 관리</div>
+          <p class="subtitle">유권자에게 후보자님의<br />프리미엄 웹 링크를 횟수<br />차감 없이 정성스럽게 전달</p>
+        </div>
+      </div>
+
+      /* 지금 '당선문자'를 선점하십시오. */
+
+      <div class="title-wrap-wrapper">
+        <div class="title-wrap-2">
+          <div class="s-title-text-wrap">
+            <p class="title">승리를 향한 마지막 한 걸음</p>
+          <div class="s-title-white">지금 <div class="s-title-purple">‘당선문자’</div>를 선점하십시오.</div>
+        </div>
+        <p class="title-10">&nbsp;선거는 속도전입니다.<br>지금 자료를 주시면 30분 뒤 후보자의 디지털 본부가 가동됩니다.
+        <button class="button-3"><div class="button-4"><div class="open-modal-btn">전문가 상담 신청</div></div></button>
+        <p class="title-11">&nbsp;*상담 신청 시, 전담 매니저가 유권해석 자료와 함께 직접 연락드립니다.
+      </div>
+      </div>
+
+      /* 푸터 */
+
+      <div class="text-logo-wrap-wrapper">
+        <div class="text-logo-wrap">
+          <div class="text-wrap">
+            <div class="s-text">(주)케이피</div>
+            <p class="s-text-2">
+              경기도 고양시 일산동구 중앙로1261번길 17, 라고프라자 10층&nbsp;&nbsp;대표이사 : 김길수<br />개인정보책임관리자
+              : 박정현&nbsp;&nbsp;&nbsp;&nbsp;<a href="#">개인정보처리방침</a>
+            </p>
+          </div>
+          <img class="kp-logo" src="./img/KP_logo_svg.svg" />
+        </div>
+      </div>
+    </div>
+
+
+</body>
+<script>
+    /**
+ * 최신형 스마트폰 내부 이미지 자동 왕복 스크롤 구현
+ */
+document.addEventListener('DOMContentLoaded', () => {
+    const scrollImg = document.querySelector('.scrolling-img');
+    const screen = document.querySelector('.phone-screen');
+    
+    if (!scrollImg || !screen) return;
+
+    let currentY = 0;
+    let direction = 1; // 1이면 아래로, -1이면 위로
+    const speed = 0.5; // 스크롤 속도
+    let isPaused = false;
+    
+    function animate() {
+        if (isPaused) {
+            requestAnimationFrame(animate);
+            return;
+        }
+
+        const screenHeight = screen.offsetHeight;
+        const imgHeight = scrollImg.offsetHeight;
+        const maxScroll = imgHeight - screenHeight;
+
+        if (maxScroll > 0) {
+            currentY += speed * direction;
+
+            // 끝에 도달하면 부드럽게 방향 전환
+            if (currentY >= maxScroll) {
+                currentY = maxScroll;
+                direction = -1;
+            } else if (currentY <= 0) {
+                currentY = 0;
+                direction = 1;
+            }
+
+            // GPU 가속을 활용한 위치 업데이트
+            scrollImg.style.transform = `translate3d(0, ${-currentY}px, 0)`;
+        }
+
+        requestAnimationFrame(animate);
+    }
+
+    // 마우스 오버 시 일시 정지 기능 추가
+    screen.addEventListener('mouseenter', () => isPaused = true);
+    screen.addEventListener('mouseleave', () => isPaused = false);
+
+    // 이미지가 완전히 로드된 후 정확한 높이로 애니메이션 시작
+    if (scrollImg.complete) {
+        animate();
+    } else {
+        scrollImg.onload = animate;
+    }
+});
+
+
+const modal = document.getElementById('modalOverlay');
+const closeBtn = document.getElementById('closeModal');
+const form = document.getElementById('consultForm');
+
+// 1. 모든 열기 버튼을 선택 (querySelectorAll 사용)
+const openBtns = document.querySelectorAll('.open-modal-btn');
+
+// 2. 각 버튼에 클릭 이벤트 등록
+openBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden'; // 배경 스크롤 방지
+    });
+});
+
+// 모달 닫기 로직
+const hideModal = () => {
+    modal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+};
+
+closeBtn.addEventListener('click', hideModal);
+
+window.addEventListener('click', (e) => {
+    if (e.target === modal) hideModal();
+});
+
+form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    alert('상담 신청이 완료되었습니다!');
+    hideModal();
+    form.reset();
+});
+
+
+  </script>
+</html>
